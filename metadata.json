@@ -1,0 +1,6 @@
+{
+  "name": "두더지 잡기 아케이드",
+  "description": "5초·30초·1분 시간 선택과 0.8초 등장 규칙, 브라우저 저장 시간별 TOP 3 랭킹을 지원하는 레트로 픽셀 아케이드 두더지 잡기 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
